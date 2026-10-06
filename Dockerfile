@@ -9,3 +9,4 @@ COPY target/*.war /usr/local/tomcat/webapps/ROOT.war
 EXPOSE 8080
 #démarrer le serveur tomcat
 CMD ["catalina.sh", "run"]
+#
